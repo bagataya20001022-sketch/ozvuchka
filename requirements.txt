@@ -1,0 +1,4 @@
+streamlit>=1.40
+edge-tts>=7.0.2
+pydub>=0.25.1
+audioop-lts; python_version >= "3.13"
